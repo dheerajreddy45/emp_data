@@ -1,0 +1,49 @@
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #ffe0b3;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+h2 {
+  margin-top: 20px;
+}
+
+table {
+  margin: 30px auto;
+  border-collapse: collapse;
+  background: white;
+  width: 90%;
+  max-width: 800px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+th {
+  background-color: #ffd18c;
+}
+
+tr:nth-child(even) {
+  background-color: #fff5e1;
+}
+
+.logout {
+  display: inline-block;
+  margin: 20px;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.logout:hover {
+  text-decoration: underline;
+}
+
+footer {
+  margin-top: 40px;
+}

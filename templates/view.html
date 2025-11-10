@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Employee data</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='view.css') }}">
+</head>
+<body>
+    <h2>Welcome {{ user }}</h2>
+    <h2>{% if role == 'admin' %}
+         ALL employess 
+        {% else %} 
+        Your Details
+        {% endif %}
+    </h2>
+    <table border="2" cellpadding="8">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Phone</th>
+            <th>Department</th>
+            <th>Salary</th>
+            {% if role == 'admin' %}
+            <th>Actions</th>
+            {% endif %}
+        </tr>
+        {% if employees %}
+            {% for emp in employees %}
+            <tr>
+                <td>{{emp.id}}</td>
+                <td>{{emp.name}}</td>
+                <td>{{emp.age}}</td>
+                <td>{{emp.phone}}</td>
+                <td>{{emp.department}}</td>
+                <td>{{emp.salary}}</td>
+                {% if role == 'admin' %}
+                <td>
+                    <a href="/edit/{{ emp.id }}">Edit</a>
+                    <a href="/delete/{{ emp.id }}" onclick="return confirm('Are you sure you want to delete this employee?')">Delete</a>
+                </td>
+                 {% endif %}
+            </tr>
+            {% endfor %}
+        {% else %}
+           <tr><td colspan="7">No employee data found for {{ user }}</td></tr>
+        {% endif %}
+    </table>
+    <br>
+    <a href="/logout" class="logout">Logout</a>
+    <br>
+     <footer>
+    <p>© 2025 DKR Factories. All Rights Reserved.</p>
+  </footer>
+    
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='add.css') }}">
+    <title>Add employee</title>
+</head>
+<body>
+    <h2>Add Employee</h2>
+    <form action="/add" method="post">
+        <input type="text" name="name" placeholder="Enter Name" required><br><br>
+        <input type="text" name="age" placeholder="Enter Age" required><br><br>
+        <input type="text" name="phone" placeholder="Enter Phone" required><br><br>
+        <input type="text" name="department" placeholder="Enter Department" required><br><br>
+        <input type="number" step="0.01" name="salary" placeholder="Enter Salary" required><br><br>
+        <button type="submit">Add Employee</button>
+    </form>
+
+    
+    <p><a href="/admin">Back to page</a></p>
+
+    <a href="/admin_login">Admin login</a>
+    <br>
+     <footer>
+    <p>© 2025 DKR Factories. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit employee</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='edit.css') }}">
+</head>
+<body>
+    <h2>Edit Employee</h2>
+    <form action="/edit/{{ employee.id }}" method="post">
+        <label>Name:</label><br>
+        <input type="text" name="name" value="{{ employee.name }}" required><br><br>
+
+        <label>Age:</label><br>
+        <input type="text" name="age" value="{{ employee.age }}" required><br><br>
+
+        <label>Phone:</label><br>
+        <input type="text" name="phone" value="{{ employee.phone }}" required><br><br>
+
+        <label>Department:</label><br>
+        <input type="text" name="department" value="{{ employee.department }}" required><br><br>
+
+        <label>Salary:</label><br>
+        <input type="text" name="salary" value="{{ employee.salary }}" required><br><br>
+
+        <button type="submit">Update</button>
+    </form>
+    <br>
+    <a href="/admin">Back to Dashboard</a>
+    <br>
+     <footer>
+    <p>© 2025 DKR Factories. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>

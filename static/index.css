@@ -1,0 +1,85 @@
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #ffe0b3;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+/* Navbar */
+.nav-box {
+  width: 100%;
+  background-color: #ffe0b3;
+  text-align: center;
+  padding: 15px 0;
+  border-bottom: 2px solid #ffd699;
+}
+.nav-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-links li {
+  display: inline-block;
+  margin: 0 25px;
+}
+.nav-links a {
+  text-decoration: none !important;  /* 🚫 removes underline */
+  color: #000 !important;            /* 🔸 black text */
+  font-size: 22px;
+  font-weight: bold;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+.nav-links a:hover {
+  color: #007bff !important;         /* 🔹 hover color */
+  transform: scale(1.05);
+}
+
+/* Optional: spacing for icons */
+.nav-links i {
+  margin-right: 6px;
+}
+.marquee-box {
+  background-color: #ffce85;
+  padding: 10px 0;
+  font-weight: bold;
+  font-size: 18px;
+  color: #002d93;
+}
+
+/* Center content */
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 70vh;
+}
+
+button {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Footer */
+footer {
+  padding: 15px 0;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .nav-links li {
+    display: block;
+    margin: 10px 0;
+  }
+}
+

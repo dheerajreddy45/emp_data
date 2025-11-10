@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DKR Factories</title>
+
+  <!-- Bootstrap for base responsiveness -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/a2b5b9a67f.js" crossorigin="anonymous"></script>
+
+  <!-- Global CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='index.css') }}">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR ===== -->
+ <div class="nav-box">
+  <nav class="navbar">
+    <ul class="nav-links">
+      <li><a href="/login"><i class="fa-solid fa-user"></i> Employee Login</a></li>
+      <li><a href="/admin_login"><i class="fa-solid fa-user-tie"></i> Admin Login</a></li>
+    </ul>
+  </nav>
+</div>
+
+
+  <!-- ===== MARQUEE ===== -->
+  <div class="marquee-container">
+    <marquee behavior="scroll" direction="left" scrollamount="8"
+             onmouseover="this.stop();" onmouseout="this.start();">
+      🎉 Welcome to <strong>DKR Group</strong> — New Registrations Open for 2025! 🎉
+    </marquee>
+  </div>
+
+  <!-- ===== MAIN CENTERED CONTENT ===== -->
+  <div class="main-wrapper">
+    <div class="main-content">
+      <h1>Welcome to DKR Factories</h1>
+      <h3>Login to join our family</h3>
+      <p>Click below if you are a new user</p>
+
+      <form action="/register" method="GET">
+        <button type="submit">Register New User</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 DKR Factories. All Rights Reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

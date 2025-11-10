@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome, {{ user }}</h1>
+        <h3>Your Role: {{ role }}</h3>
+        <p>Choose an action below:</p>
+
+        <a href="{{ url_for('view') }}">View Employees</a>
+        <a href="{{ url_for('add') }}">Add Employee</a>
+        <a href="{{ url_for('logout') }}">Logout</a>
+
+        <!-- <hr style="margin: 30px 0; border: 1px solid white;"> -->
+        <h3>Admin Section</h3>
+        {% if role == 'admin' %}
+            <a href="{{ url_for('admin_page') }}">Go to Admin Dashboard</a>
+        {% else %}
+            <a href="{{ url_for('login') }}">Login as Admin</a>
+        {% endif %}
+    </div>
+</body>
+</html>

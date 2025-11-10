@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='admin.css') }}">
+</head>
+<body>
+    <h1>Our Guider Dashboard</h1>
+    <p> Welcome, {{ user }}</p>
+    <h2> Please give Respect to our employees because they are also part of our family!!</h2>
+    <!-- <p> Welcome, {{ user }}</p> -->
+    
+     <h2>ALL Employees</h2>
+     <table border="2" cellpadding="5">
+        <tr>
+            <td>ID</td>
+            <td>NAME</td>
+            <td>AGE</td>
+            <td>PHONE</td>
+            <td>DEPARTMENT</td>
+            <td>Salary</td>
+            <td>ACTIONS</td>
+        </tr>
+        {% for emp in employees %}
+         <tr>
+             <td>{{ emp.id }}</td>
+            <td>{{ emp.name }}</td>
+            <td>{{ emp.age }}</td>
+            <td>{{ emp.phone }}</td>
+            <td>{{ emp.department }}</td>
+            <td>{{ emp.salary }}</td>
+            <td>
+                <a href="/edit/{{ emp.id }}">Edit</a><br><br>
+                <a href="/delete/{{ emp.id }}" onclick="return confirm('Are you sure Boss')">Delete</a>
+            </td>
+         </tr>
+         {% endfor %}
+      </table>
+
+      <br>
+  <div style="text-align:center;">
+        <form action="/add" method="GET">
+            <button type="submit">Add Employee</button>
+        </form>
+
+        <form action="/logout" method="GET">
+            <button type="submit" style="background:#d63031;">Logout</button>
+        </form>
+        <br>
+         <footer>
+    <p>© 2025 DKR Factories. All Rights Reserved.</p>
+  </footer>
+    </div>
+</body>
+</html>
